@@ -108,12 +108,11 @@
         <button class="support-dialog-close" type="button" aria-label="Close message">×</button>
         <div class="support-dialog-heading">
           <img src="${isHomepage ? "assets/images/bfo-flower-mark.png" : "../assets/images/bfo-flower-mark.png"}" alt="" width="76" height="76" />
-          <h2 id="support-dialog-title">Help Us Take This Work Further</h2>
+          <h3 id="support-dialog-title">Help Us Take This Work Further</h3>
         </div>
         <div class="support-dialog-message">
-          <p>Behind every meaningful effort is a commitment to people and the communities they call home. At Bearing Fruit Organization, our work is centred on creating opportunities, addressing real needs and helping people move towards a better future.</p>
-          <p>There is still much to be done, and we cannot do it all alone. We welcome individuals and organizations who share our commitment and are willing to contribute in ways that make this work possible.</p>
-          <p>Your support will help us reach more people, respond to more needs and continue the work where it matters most.</p>
+          <p>At Bearing Fruit Organization, we are committed to creating opportunities, supporting communities and improving lives.</p>
+          <p>With your support, we can reach more people and make a lasting difference.</p>
           <p class="support-dialog-emphasis">If you would like to be part of this effort, we invite you to join us.</p>
         </div>
         <a class="support-dialog-cta" href="${involvedUrl}">Support Our Work</a>
